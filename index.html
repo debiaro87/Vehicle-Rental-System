@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vehicle Rental Management System</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">V</span>
+                <span>Vehicle<span class="logo-highlight">Rental</span></span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="vehicles.html">Vehicles</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="login.html" class="login-link">Login</a>
+                <a href="register.html" class="btn btn-primary">Sign Up</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <main>
+
+        <section class="hero">
+            <div class="container hero-content">
+
+                <span class="hero-label">YOUR JOURNEY STARTS HERE</span>
+
+                <h1>
+                    Find Your Perfect Ride.
+                    <span>Drive With Confidence.</span>
+                </h1>
+
+                <p>
+                    Discover comfortable, reliable and affordable vehicles
+                    for your next journey. Book your ideal car with ease.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="vehicles.html" class="btn btn-primary">
+                        Explore Vehicles
+                    </a>
+
+                    <a href="about.html" class="btn btn-outline">
+                        Learn More
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Booking Search Section -->
+        <section class="booking-section container">
+
+            <div class="booking-heading">
+                <h2>Find Your Rental Car</h2>
+                <p>Choose your location and travel dates.</p>
+            </div>
+
+            <form class="booking-form" id="searchForm">
+
+                <div class="form-group">
+                    <label for="pickup">Pickup Location</label>
+                    <input
+                        type="text"
+                        id="pickup"
+                        placeholder="Enter pickup location"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="pickupDate">Pickup Date</label>
+                    <input type="date" id="pickupDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="returnDate">Return Date</label>
+                    <input type="date" id="returnDate" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Search Cars
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Featured Vehicles -->
+        <section class="featured-section container">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">OUR COLLECTION</span>
+                    <h2>Featured Vehicles</h2>
+                    <p>Explore some of our popular rental vehicles.</p>
+                </div>
+
+                <a href="vehicles.html" class="view-all">
+                    View All Vehicles →
+                </a>
+            </div>
+
+            <div class="vehicle-grid" id="featuredVehicles">
+
+                <!-- Vehicle cards will be added here -->
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div>
+                <a href="index.html" class="logo footer-logo">
+                    <span class="logo-icon">V</span>
+                    <span>Vehicle<span class="logo-highlight">Rental</span></span>
+                </a>
+
+                <p>
+                    Making every journey comfortable,
+                    convenient and reliable.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="vehicles.html">Vehicles</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p>Email: info@example.com</p>
+                <p>Phone: +251 900 000 000</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                &copy; 2026 Web-Based Vehicle Rental Management System.
+                All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
